@@ -1,0 +1,38 @@
+<header class="site-header">
+    <div class="site-header__inner">
+        <a href="travel_recommendation.html" class="site-logo">
+            <img src="logo.jpg" alt="" class="site-logo__image">
+            Travel Bloom
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="travel_recommendation.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <form class="site-search" role="search" aria-label="Search destinations">
+            <label class="visually-hidden" for="site-search-input">Search destinations</label>
+            <div class="site-search__field">
+                
+                <input
+                    type="text"
+                    id="site-search-input"
+                    class="site-search__input"
+                    placeholder="Search..."
+                    autocomplete="off"
+                    inputmode="search"
+                    enterkeyhint="search"
+                >
+                <span class="site-search__icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+                    </svg>
+                </span>
+            </div>
+            <button type="submit" class="site-search__btn">Search</button>
+            <button type="button" class="site-search__btn site-search__btn--clear" id="site-search-clear">Clear</button>
+        </form>
+    </div>
+</header>
