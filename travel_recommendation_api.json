@@ -6,13 +6,17 @@
             "cities": [
                 {
                     "name": "Sydney, Australia",
-                    "imageUrl": "enter_your_image_for_sydney.jpg",
-                    "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+                    "imageUrl": "sydney_australia.jpg",
+                    "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge.",
+                    "keywords": ["sydney", "australia", "city", "cities", "opera", "harbour", "harbor"],
+                    "timezone": "Australia/Sydney"
                 },
                 {
                     "name": "Melbourne, Australia",
-                    "imageUrl": "enter_your_image_for_melbourne.jpg",
-                    "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
+                    "imageUrl": "melbourne_australia.jpg",
+                    "description": "A cultural hub famous for its art, food, and diverse neighborhoods.",
+                    "keywords": ["melbourne", "australia", "city", "cities", "art", "culture"],
+                    "timezone": "Australia/Melbourne"
                 }
             ]
         },
@@ -22,13 +26,17 @@
             "cities": [
                 {
                     "name": "Tokyo, Japan",
-                    "imageUrl": "enter_your_image_for_tokyo.jpg",
-                    "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
+                    "imageUrl": "tokyo_japan.jpg",
+                    "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture.",
+                    "keywords": ["tokyo", "japan", "city", "cities", "cherry", "blossom", "blossoms", "metropolis"],
+                    "timezone": "Asia/Tokyo"
                 },
                 {
                     "name": "Kyoto, Japan",
-                    "imageUrl": "enter_your_image_for_kyoto.jpg",
-                    "description": "Known for its historic temples, gardens, and traditional tea houses."
+                    "imageUrl": "kyoto_japan.jpg",
+                    "description": "Known for its historic temples, gardens, and traditional tea houses.",
+                    "keywords": ["kyoto", "japan", "city", "cities", "garden", "gardens", "tea"],
+                    "timezone": "Asia/Tokyo"
                 }
             ]
         },
@@ -38,13 +46,17 @@
             "cities": [
                 {
                     "name": "Rio de Janeiro, Brazil",
-                    "imageUrl": "enter_your_image_for_rio.jpg",
-                    "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
+                    "imageUrl": "rio_de_janeiro_brazil.jpg",
+                    "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks.",
+                    "keywords": ["rio", "janeiro", "brazil", "city", "cities", "carnival"],
+                    "timezone": "America/Sao_Paulo"
                 },
                 {
                     "name": "São Paulo, Brazil",
-                    "imageUrl": "enter_your_image_for_sao-paulo.jpg",
-                    "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
+                    "imageUrl": "sao_paulo_brazil.jpg",
+                    "description": "The financial hub with diverse culture, arts, and a vibrant nightlife.",
+                    "keywords": ["sao", "paulo", "brazil", "city", "cities", "nightlife", "culture"],
+                    "timezone": "America/Sao_Paulo"
                 }
             ]
         }
@@ -53,28 +65,36 @@
         {
             "id": 1,
             "name": "Angkor Wat, Cambodia",
-            "imageUrl": "enter_your_image_for_angkor-wat.jpg",
-            "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+            "imageUrl": "angkor_wat_cambodia.jpg",
+            "description": "A UNESCO World Heritage site and the largest religious monument in the world.",
+            "keywords": ["angkor", "wat", "cambodia", "temple", "temples", "heritage", "monument"],
+            "timezone": "Asia/Phnom_Penh"
         },
         {
             "id": 2,
             "name": "Taj Mahal, India",
-            "imageUrl": "enter_your_image_for_taj-mahal.jpg",
-            "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
+            "imageUrl": "taj_mahal_india.jpg",
+            "description": "An iconic symbol of love and a masterpiece of Mughal architecture.",
+            "keywords": ["taj", "mahal", "india", "temple", "temples", "love", "mughal", "architecture"],
+            "timezone": "Asia/Kolkata"
         }
     ],
     "beaches": [
         {
             "id": 1,
             "name": "Bora Bora, French Polynesia",
-            "imageUrl": "enter_your_image_for_bora-bora.jpg",
-            "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
+            "imageUrl": "bora_bora_french_polynesia.jpg",
+            "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows.",
+            "keywords": ["bora", "polynesia", "beach", "beaches", "island", "islands", "tropical", "water"],
+            "timezone": "Pacific/Tahiti"
         },
         {
             "id": 2,
             "name": "Copacabana Beach, Brazil",
-            "imageUrl": "enter_your_image_for_copacabana.jpg",
-            "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
+            "imageUrl": "copacabana_brazil.jpg",
+            "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views.",
+            "keywords": ["copacabana", "rio", "brazil", "beach", "beaches", "coast", "sand"],
+            "timezone": "America/Sao_Paulo"
         }
     ]
 }

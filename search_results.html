@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="content-page">
+    <div id="site-header"></div>
+    <div id="site-social"></div>
+
+    <main class="page-main">
+        <h1>Search Results</h1>
+        <div class="page-main__box">
+            <p id="search-summary">Search by keyword such as beach, temple, japan, or city.</p>
+        </div>
+        <div id="search-results" class="recommendations-grid" aria-live="polite"></div>
+        <p id="no-results" class="recommendations-empty" hidden>No destinations match that keyword.</p>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/includes.js"></script>
+    <script src="js/search-utils.js"></script>
+    <script src="js/search_results.js"></script>
+</body>
+</html>
