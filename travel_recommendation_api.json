@@ -3,6 +3,10 @@
         {
             "id": 1,
             "name": "Australia",
+            "imageUrl": "sydney_australia.jpg",
+            "description": "A vast country known for iconic cities, stunning coastlines, and unique wildlife.",
+            "keywords": ["australia", "country", "countries"],
+            "timezone": "Australia/Sydney",
             "cities": [
                 {
                     "name": "Sydney, Australia",
@@ -23,6 +27,10 @@
         {
             "id": 2,
             "name": "Japan",
+            "imageUrl": "tokyo_japan.jpg",
+            "description": "An island nation blending ancient traditions with cutting-edge modern culture.",
+            "keywords": ["japan", "country", "countries"],
+            "timezone": "Asia/Tokyo",
             "cities": [
                 {
                     "name": "Tokyo, Japan",
@@ -43,6 +51,10 @@
         {
             "id": 3,
             "name": "Brazil",
+            "imageUrl": "rio_de_janeiro_brazil.jpg",
+            "description": "South America's largest country, famous for carnival, rainforests, and vibrant cities.",
+            "keywords": ["brazil", "country", "countries"],
+            "timezone": "America/Sao_Paulo",
             "cities": [
                 {
                     "name": "Rio de Janeiro, Brazil",
