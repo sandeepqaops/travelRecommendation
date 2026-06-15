@@ -2,6 +2,16 @@ let travelData = null;
 let localTimeIntervalId = null;
 
 function getAllSearchItems() {
+    const countries = travelData.countries.map((country) => ({
+        name: country.name,
+        imageUrl: country.imageUrl,
+        description: country.description,
+        keywords: country.keywords || [],
+        timezone: country.timezone,
+        category: "Country",
+        section: "countries",
+    }));
+
     const cities = travelData.countries.flatMap((country) =>
         country.cities.map((city) => ({
             ...city,
@@ -23,7 +33,7 @@ function getAllSearchItems() {
         section: "beaches",
     }));
 
-    return [...cities, ...temples, ...beaches];
+    return [...countries, ...cities, ...temples, ...beaches];
 }
 
 function createCard(item) {
@@ -62,7 +72,7 @@ function updateSummary(query, resultCount) {
     if (!summary) return;
 
     if (!query) {
-        summary.textContent = `Showing all ${resultCount} destinations. Search by keyword such as beach, temple, japan, or city.`;
+        summary.textContent = `Showing all ${resultCount} destinations. Search by keyword such as beach, temple, city, or country.`;
         return;
     }
 

@@ -2,6 +2,7 @@ const SECTION_KEYWORDS = {
     beaches: ["beach", "beaches"],
     temples: ["temple", "temples"],
     cities: ["city", "cities"],
+    countries: ["country", "countries"],
 };
 
 function normalizeKeyword(value) {
